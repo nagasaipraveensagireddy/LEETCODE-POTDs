@@ -1,0 +1,47 @@
+a 0
+
+aa 0
+
+ab -1
+
+abc 1
+
+abcd -1
+
+abcacbd 1
+
+abcdab -1
+
+aba 0
+
+abcba 0
+
+abcc -1
+
+abca 0
+
+abcdefg 3
+
+abcdefgh -1
+
+abccde 2
+
+abcddc -1
+
+zxyyxw 1
+
+aaaaaa 0
+
+abababab -1
+
+abcdeffedcba 0
+
+aabbccdd -1
+
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx  -1
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbccccccccccccccccccccccccccccccccccccccccccccccccc 49
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -1
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 0
