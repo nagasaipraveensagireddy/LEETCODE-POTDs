@@ -1,0 +1,95 @@
+fool3e7bar leet 3 1
+e 3
+t 7
+t 8
+
+fooleetbar f00l 1 0
+o 0
+
+Fool33tbaR leetd 5 1
+e 3
+t 7
+t 8
+d b
+p b
+
+a a 0 1
+
+b a 1 1
+a b
+
+a b 1 0
+a b
+
+abc abc 0 1
+
+abx abc 0 0
+
+xxabyy abc 1 1
+c y
+
+abxabc abc 1 1
+c x
+
+ABC abc 3 1
+a A
+b B
+c C
+
+abc ABC 3 0
+a A
+b B
+c C
+
+a1B A!b 3 1
+A a
+! 1
+b B
+
+0oO o0O 3 1
+o 0
+O o
+0 o
+
+c a 2 0
+a b
+b c
+
+bb aa 1 1
+a b
+
+ab aa 1 1
+a b
+
+zzabc abc 3 1
+a z
+b z
+c z
+
+abXcd abcd 1 0
+c X
+
+xabcyabc abc 3 1
+a x
+b y
+c z
+
+12A3 A123 4 1
+A 1
+1 2
+2 A
+3 3
+
+aAa AAA 1 1
+A a
+
+zzxz zzx 2 1
+z x
+x z
+
+aaaaab aaaac 1 1
+c b
+
+ababa babab 2 1
+b a
+a b
