@@ -1,0 +1,79 @@
+a a 1
+
+a z 1
+
+a abcdefghijklmnopqrstuvwxyz 1
+
+ab ab 1
+
+ab ba 0
+
+ab aa 1
+
+ab bb 1
+
+abc abc 1
+
+abc ab 0
+
+abc axc 1
+
+abc xbc 1
+
+abc abx 1
+
+cat chat 1
+
+plane apple 0
+
+aaaa aaaaa 1
+
+aaaa aaab 1
+
+aaaa bbbb 0
+
+abcd abxd 1
+
+abcd axyd 0
+
+abcd wxyz 0
+
+abcd axbzc 0
+
+axbc arzzbwwc 1
+
+abba baaba 1
+
+edcde egfdbdfge 1
+
+abc zzazzz 0
+
+abc zazbz 1
+
+abc zzbza 0
+
+abc acb 0
+
+abc bac 0
+
+abc cab 0
+
+abc zzzzabczz 1
+
+abcd abdc 0
+
+abcd acbd 0
+
+abcd abc 0
+
+z a 1
+
+a zzzzzzzzzzzzzzzzzzzz 1
+
+ab zzzzzzzzzz 0
+
+abc azzzzzzzzzzc 1
+
+abc azzzzzzzzzzb 0
+
+abc azzzzzzzzzzczzzzzzzzzz 1
