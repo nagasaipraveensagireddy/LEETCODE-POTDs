@@ -1,0 +1,79 @@
+1
+a
+1
+a
+
+1
+a
+0
+b
+
+2
+ilove
+1
+i love
+
+2
+ilove
+0
+i ilove
+
+3
+iloveleetcode
+1
+i love leetcode
+
+3
+iloveleetcode
+0
+i love leet
+
+3
+iloveleetcode
+0
+i love leetcodee
+
+3
+apple
+1
+ap p le
+
+3
+apple
+1
+ap ple a
+
+4
+helloworld
+1
+hello world extra words
+
+4
+helloworld
+1
+hello wor ld extra
+
+2
+abc
+1
+a bc
+
+2
+abc
+1
+ab c
+
+3
+abcdef
+0
+a b c
+
+3
+abcdef
+0
+a bc d
+
+3
+programming
+1
+pro gram ming
