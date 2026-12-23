@@ -1,0 +1,47 @@
+a 1 0
+
+abc 2 1
+
+aabb 2 0
+
+yyyzz 1 2
+
+aabbcc 1 4
+
+aaabbbcc 1 5
+
+aaaabbbbcc 2 2
+
+abcd 1 3
+
+aabbccdd 2 4
+
+aaaaabcde 2 3
+
+abcdefghijklmnop 1 15
+
+abcdefghijklmnop 15 1
+
+zzzzzzzzzzzzzzab 1 2
+
+aaaabbbccdd 2 4
+
+ababababccccdd 2 2
+
+abcabcabcabc 2 4
+
+mmmmnnnnoo 2 2
+
+abcdefghijklmno 8 7
+
+aaaaaaaaaaaaaaa 1 0
+
+abbbbbbbbbbbbbb 1 1
+
+aaabbbcccddd 3 3
+
+aaabbbcccddd 2 6
+
+abcdefghijklmnop 16 0
+
+qwertyuiopasdfgh 8 8
