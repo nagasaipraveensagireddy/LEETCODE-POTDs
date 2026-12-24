@@ -1,0 +1,65 @@
+a 1
+
+z 1
+
+aa 3
+
+ab 4
+
+ba 4
+
+aaa 6
+
+abc 10
+
+aba 9
+
+abbca 28
+
+code 20
+
+abcd 20
+
+dcba 20
+
+aaaaa 15
+
+abcde 35
+
+ababa 25
+
+abcabc 46
+
+aabbcc 37
+
+zzzzzz 21
+
+azazaz 36
+
+abcdefghijklmnopqrstuvwxyz 3276
+
+zyxwvutsrqponmlkjihgfedcba 3276
+
+aaaaaaaaaa 55
+
+ababababab 100
+
+abcabcabcabc 199
+
+abacabadabacaba 357
+
+mississippi 148
+
+thequickbrownfox 794
+
+qwertyuiopasdfghjklzxcvbnm 3276
+
+abcdefghijklmnopqrstuvwxyza 3653
+
+aaaaaaaaaabbbbbbbbbb 310
+
+abccbaabccba 187
+
+leetcode 105
+
+zzxyzzxyzzxy 191
